@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Nilima</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-image: url('https://uploads.onecompiler.io/42px9wsgs/1797322951986/Wistful%20Blue-Hour%20Cloudscape.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Georgia, serif;
+    padding: 20px;
+}
+
+/* Glass Card */
+
+.container {
+    width: 100%;
+    max-width: 650px;
+
+    background: rgba(0, 0, 0, 0.48);
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(7px);
+
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 18px;
+
+    padding: 40px 30px;
+    text-align: center;
+
+    box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+
+    animation: cardAppear 1.5s ease;
+}
+
+/* Main Heading */
+
+h1 {
+    color: #f6dfd2;
+    font-size: clamp(30px, 6vw, 48px);
+    font-weight: normal;
+    letter-spacing: 2px;
+
+    animation: fadeDown 1.5s ease;
+}
+
+.date {
+    color: #d7c6c0;
+    font-size: 14px;
+    letter-spacing: 4px;
+    margin-top: 15px;
+
+    animation: fadeIn 2s ease;
+}
+
+/* Divider */
+
+.line {
+    width: 65px;
+    height: 1px;
+    background: #e6bfae;
+    margin: 28px auto;
+    animation: expand 2s ease;
+}
+
+/* Letter */
+
+.message {
+    color: #f1eeee;
+    font-size: 17px;
+    line-height: 2;
+    letter-spacing: 0.4px;
+
+    animation: fadeUp 2.5s ease;
+}
+
+.signature {
+    margin-top: 30px;
+    color: #eac9b9;
+    font-style: italic;
+    font-size: 17px;
+
+    animation: fadeUp 3s ease;
+}
+
+/* Animations */
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes expand {
+    from { width: 0; }
+    to { width: 65px; }
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.94);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    body {
+        background-attachment: scroll;
+        padding: 15px;
+    }
+
+    .container {
+        padding: 30px 20px;
+    }
+
+    .message {
+        font-size: 15px;
+        line-height: 1.9;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Happy Birthday</h1>
+
+    <h1>Nilima</h1>
+
+    <div class="date">
+        28 DECEMBER, 2026
+    </div>
+
+    <div class="line"></div>
+
+    <p class="message">
+        Dear Nilima,<br><br>
+
+        May your birthday be filled with peaceful moments,
+        warm smiles, beautiful memories, and countless
+        reasons for joy.<br><br>
+
+        I hope the year ahead brings new opportunities,
+        delightful surprises, and all the good things
+        you truly deserve.<br><br>
+
+        Keep shining in your own unique way.
+        May your life — today and always —
+        be as beautiful as spring flowers.
+    </p>
+
+    <div class="signature">
+        With best wishes ♡
+    </div>
+
+</div>
+
+</body>
+</html>
